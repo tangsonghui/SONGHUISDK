@@ -1,0 +1,1418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0029BBDC548FDEEF855A57585F27A3E2 /* UIViewController+YPNavigationBarTransition.m in Sources */ = {isa = PBXBuildFile; fileRef = 6923DE116707BD0DA4F6F45258C28B0E /* UIViewController+YPNavigationBarTransition.m */; };
+		02E825713470DE94033145E7A05953DE /* YPNavigationControllerDelegateProxy.m in Sources */ = {isa = PBXBuildFile; fileRef = E8FECEDBF815073C4940DDB817DAB2CA /* YPNavigationControllerDelegateProxy.m */; };
+		040CC7F57FDD5F489EE9226CA27CB104 /* CTAssetScrollView.m in Sources */ = {isa = PBXBuildFile; fileRef = 8E301ED579C5E7EC55C7EF2AD14E2235 /* CTAssetScrollView.m */; };
+		0418AF7A103D876D536FBE4060443E63 /* NSNumberFormatter+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 09A244149F95C9E708C3DA77C2D77415 /* NSNumberFormatter+CTAssetsPickerController.m */; };
+		0737FAB9763474E7AE95A2CBA9A31425 /* hu.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 0BD4A965F4D286B39A19633E4EF126F5 /* hu.lproj */; };
+		0776850A15EB2BCEF35CFCFBB378AE3F /* PHAssetCollection+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 56E7DACCBEC4275C1DB9143CBE27E40D /* PHAssetCollection+CTAssetsPickerController.m */; };
+		07FB013AFCCC185014C7D19D34F80712 /* ru.lproj in Resources */ = {isa = PBXBuildFile; fileRef = EDECFCAA88385C29CF25500693375CF0 /* ru.lproj */; };
+		085AF0FCC35E3DAC0A31E4AC18A4B01F /* CTAssetsGridView.h in Headers */ = {isa = PBXBuildFile; fileRef = C5516866BE30A86F0AFDBC868208959C /* CTAssetsGridView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		0AAECDCA66836EA1399B43033B5F378C /* pt.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 1F302D672671077D1A829FF793EA0F7B /* pt.lproj */; };
+		0B2D8D0FBBB8AC0124263FD3C26945FE /* CTAssetsPageView.h in Headers */ = {isa = PBXBuildFile; fileRef = 9E930E813B7A5D0C15064DC633C8CD9C /* CTAssetsPageView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1165454B1DAD09632DB3CF8A244C4AED /* PHAssetCollection+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = E266EF401965FF96E196430804620A24 /* PHAssetCollection+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		13B78F117C6FA0C283123C98EE6FEE45 /* CTAssetsViewControllerTransition.h in Headers */ = {isa = PBXBuildFile; fileRef = A761E8AE7C7E4C14EC808D459D110222 /* CTAssetsViewControllerTransition.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		16DDD0E14DEF30EA34317568B7C58484 /* NSIndexSet+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = E8721B8E1913DF789A2A4480B1033907 /* NSIndexSet+CTAssetsPickerController.m */; };
+		17D0A231E04B5A5442BCB60363BB3065 /* CTAssetsGridViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = F2C10C8BD4A853F91706E9EE3DBFDBA4 /* CTAssetsGridViewCell.m */; };
+		1AE798A111FB5170F11F096D2BBAEDD0 /* nl.lproj in Resources */ = {isa = PBXBuildFile; fileRef = E1856C19D4EEF0E4C84FDB3A63B1ED9B /* nl.lproj */; };
+		1C7AEE3C8423AAAD0B2FACE6038EAE19 /* CTAssetThumbnailOverlay.m in Sources */ = {isa = PBXBuildFile; fileRef = 832B148A2D841B346F0EC35D895E82AC /* CTAssetThumbnailOverlay.m */; };
+		1EDDAA9CDC1A64A1A9EC347481F97A34 /* ja.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 6DB74EC031EFC2F2DC0C31D880C1E60E /* ja.lproj */; };
+		21B5696941D458FAA93D41224EF329EA /* UICollectionView+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = CCC6B4633760D214EB7F2850C738C50D /* UICollectionView+CTAssetsPickerController.m */; };
+		2330AED7F1A6392D555A3B60B504FA31 /* CTAssetThumbnailStacks.h in Headers */ = {isa = PBXBuildFile; fileRef = 9DDDEE89ADB68F0B53283E3361FE8C58 /* CTAssetThumbnailStacks.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		282265BAB6449EE50DD97D6DABCAF351 /* NSArray+PureLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = 57B29416459338FA8979D715B7234F12 /* NSArray+PureLayout.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2991EF024276C8CBD46CDB413AE9AF92 /* fi.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 37C86CB8B237324407D943894CAF4292 /* fi.lproj */; };
+		2C8071C9F9D4599563502B374F1E5D9E /* CTAssetCheckmark.m in Sources */ = {isa = PBXBuildFile; fileRef = 2AFD8D98E658FE2777F4B556FB43F306 /* CTAssetCheckmark.m */; };
+		2CE1EECFCF7ADD688CAD5E27B9D90728 /* CTAssetSelectionButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 3213BD550072EC42FBA13A4CD7EDF6D1 /* CTAssetSelectionButton.m */; };
+		2E676F232FC0E1B510C2B0A30EEF3C3A /* YPNavigationBarTransition.h in Headers */ = {isa = PBXBuildFile; fileRef = 3B5C814F715B94D8A145D71751EFEB6D /* YPNavigationBarTransition.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3061A6070ADDDC5C9EFEE955556AD5E3 /* UIToolbar+YPConfigure.h in Headers */ = {isa = PBXBuildFile; fileRef = 8A984C081A1E36CD90B492CA3691C0A4 /* UIToolbar+YPConfigure.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3121F45F3D1EBFCC987976073B3C9492 /* UIImage+YPConfigure.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FB37C35A86930B2ED93396ECD057563 /* UIImage+YPConfigure.m */; };
+		316C6AE3B52492BCC3C8A62AB42B95F3 /* CTAssetsNavigationController.m in Sources */ = {isa = PBXBuildFile; fileRef = E274D8BA858CEB58F596BEA9700B7429 /* CTAssetsNavigationController.m */; };
+		332388892B00258EFE17890AC84D375A /* ALView+PureLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 668B5A5E8B7912E571C26168633F4CCA /* ALView+PureLayout.m */; };
+		33C99D09C3CB771AC11CBB6F0CADF89A /* CTAssetSelectionLabel.m in Sources */ = {isa = PBXBuildFile; fileRef = DCCFF1034221F909AA14073D57B5B209 /* CTAssetSelectionLabel.m */; };
+		362ABBB50A7648F7E8D885F3C71D3FD1 /* CTAssetSelectionLabel.h in Headers */ = {isa = PBXBuildFile; fileRef = BACDF00AAFEB7BBD641E50D7975AE624 /* CTAssetSelectionLabel.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3636646F31ABD9B5473360FB774784CE /* UIImage+YPConfigure.h in Headers */ = {isa = PBXBuildFile; fileRef = 29EB813A9F2EC5722E31051EC28F364A /* UIImage+YPConfigure.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		39264B3DB684B56A7BCC08EE7E0EB56E /* CTAssetsGridView.m in Sources */ = {isa = PBXBuildFile; fileRef = 06DE0BFC1AE231E2D0A6CCCEB8E82EEB /* CTAssetsGridView.m */; };
+		3B7C29113E336EE106D1B031E01F0572 /* CTAssetsGridSelectedView.m in Sources */ = {isa = PBXBuildFile; fileRef = 189FF3745DAB5B137CA36C50AAA6C463 /* CTAssetsGridSelectedView.m */; };
+		3DD4425B2DC33E5367346FE0399DFE41 /* CTAssetPlayButton.h in Headers */ = {isa = PBXBuildFile; fileRef = 9AE633912A0886775F6F9A5AB1746E12 /* CTAssetPlayButton.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		411B0CE14F462C57954955EB58C96D68 /* CTAssetCollectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C355871F0D6239EE516396C13D4D7A3B /* CTAssetCollectionViewController.m */; };
+		420946A2F01B0ADAA7CEA6E4F14A1971 /* CTAssetsGridViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A1FC0A731E50724A76B58EBB1642646B /* CTAssetsGridViewController.m */; };
+		427B4083295948C49E22E48186541C08 /* ar.lproj in Resources */ = {isa = PBXBuildFile; fileRef = D4F16D6C7DBF7B0C8C5AC73BCA4B2EF1 /* ar.lproj */; };
+		43DD2C4EBFD4B3B1DF66CE7446338B77 /* UIImage+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = 194DB43C89DE3C79BBEAFA1D36BDA99C /* UIImage+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		44EF3D1442BF279B457DF9AB1E124D9B /* CTAssetsGridViewLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = EFCA730C55F037A2D75335EEFCE05690 /* CTAssetsGridViewLayout.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		46529472C28D4DF30C8A2A43860EF39D /* UICollectionView+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = DEB7D9968D773F51EC6C2D063F5DB2EE /* UICollectionView+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		499558CBC2984920C77C908952F771EA /* UIToolbar+YPConfigure.m in Sources */ = {isa = PBXBuildFile; fileRef = 74DB93C1F4EB53A2B89811FD4FC66652 /* UIToolbar+YPConfigure.m */; };
+		4D54A3077D8046BAFB9B1D8F89818FEB /* PureLayout+Internal.h in Headers */ = {isa = PBXBuildFile; fileRef = 0C8BD5D8C9A50B198A98509437F2D494 /* PureLayout+Internal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4D6C15DC0344FE5DDB0A2ED470FB3A76 /* PHAsset+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = A4DA89323392E26716E69E23DC885AEE /* PHAsset+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4D99BDA257138434BF27A6D4124B2438 /* YPNavigationBarTransitionCenterInternal.h in Headers */ = {isa = PBXBuildFile; fileRef = 9C615B7FC917D2CA9650C8755EDE03F7 /* YPNavigationBarTransitionCenterInternal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		55C1FF1E29EE93DE1CF2E35E685E1029 /* NSArray+PureLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = D552D1F4C7A5BE3FF91B212AD9AA562E /* NSArray+PureLayout.m */; };
+		566E3931862A136D4362868374A1F39E /* CTAssetItemViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 34CC02CE005D358A2A236C4744F463DC /* CTAssetItemViewController.m */; };
+		5715FE48D58F9E948675F0B2D02352FB /* CTAssetCheckmark.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C89D091B9DA45BE0248C1ED7E3344B9 /* CTAssetCheckmark.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		58B6203F42DD451FA4EA12AB55167C3E /* CTAssetsPageView.m in Sources */ = {isa = PBXBuildFile; fileRef = AC6055765435F202A6E9602591A3044C /* CTAssetsPageView.m */; };
+		599E5C69BB6F49A3A1E8BAFD7688C571 /* CTAssetsPickerAccessDeniedView.h in Headers */ = {isa = PBXBuildFile; fileRef = FD3CE5F64A4AFD74726F861C5CD2592A /* CTAssetsPickerAccessDeniedView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5D4B95C150B3820CD3F4E40656856F9D /* PureLayout-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 91F95CB2A4CC48B9FBC369916354D9E1 /* PureLayout-dummy.m */; };
+		60A6A3B18398E2378A5BB2BD6619B4B8 /* de.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 7D206F53FE24B5FAD51ACB7D0EB88AF8 /* de.lproj */; };
+		63858E642CF59765C4BA6FA725EF5437 /* CTAssetPlayButton.m in Sources */ = {isa = PBXBuildFile; fileRef = 9255D7ACDEFC949A68DE50D92871EF5D /* CTAssetPlayButton.m */; };
+		64C94D330D67C61D6822A8F989B8E963 /* CTAssetCollectionViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 7D342A3B50F974AA5F20E07B04009503 /* CTAssetCollectionViewCell.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6D94DD5CAD98715D8425F43952DD85CC /* CTAssetsPickerDefines.h in Headers */ = {isa = PBXBuildFile; fileRef = 11C22D60C929F555BB9C2B2AB7752423 /* CTAssetsPickerDefines.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6FB0B38C9AA705EEDE8126E8086DFDDA /* da.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2F3AFCAA0535E61EE195367CAFF9A941 /* da.lproj */; };
+		7088418917B1C1B1435A6FCC5094C663 /* NSBundle+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = 94DCD5624F4750A2AE3776EBE66492BA /* NSBundle+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		709859BABF8CB290904AFAFD3D67B761 /* CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = B63B071D4460BD2B9C6B3FD02FBA7D91 /* CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		71B86F92A619D9FB8CEF94B4ED62A93E /* NSLayoutConstraint+PureLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = C7CD179A3E3FCE45479E1F76EDCC1DA6 /* NSLayoutConstraint+PureLayout.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		73DCD6054596619792E97CFDAB13A8B0 /* CTAssetsPickerNoAssetsView.h in Headers */ = {isa = PBXBuildFile; fileRef = 047A40EC1CD1E8920B42C7C4CBCD8033 /* CTAssetsPickerNoAssetsView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		73E7F6D83F3B952FEA0F78B4CBC50484 /* YPNavigationController.m in Sources */ = {isa = PBXBuildFile; fileRef = 95283CF0EC2858C91A02644C1A8F4DC4 /* YPNavigationController.m */; };
+		7CE784F2F03CC8A6A7B3FFF13BDEB394 /* YPNavigationBarTransition-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F42083B1A7205FC8E72744FD181B831C /* YPNavigationBarTransition-dummy.m */; };
+		7E6AB098787EB2F16C0E9C631E092124 /* NSIndexSet+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = 2894AD057734DABF1B9150E6234932F7 /* NSIndexSet+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		821E860C84BDB0EC3FA566E7505CD6D2 /* CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5F7B3FB2CB4BD61DADFBB3F204F01E3F /* CTAssetsPickerController.m */; };
+		8340E84EEB292016DD3016ECDFCA3A84 /* CTAssetsPickerController+Internal.h in Headers */ = {isa = PBXBuildFile; fileRef = 22E24761D3D82FFC1972C4D48F78D143 /* CTAssetsPickerController+Internal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		856DEF98FBCE046AFF65081FD0658070 /* id.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 04B9424A0C90DACD62CB471D35B48921 /* id.lproj */; };
+		8634C0932AE4314C80AE2F9A70AD129A /* CTAssetCollectionViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 097CDAA82A9547A2B8C225172B56AED4 /* CTAssetCollectionViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		86624ECDE01D664A4F500C853D4F56F2 /* CTAssetsGridViewFooter.m in Sources */ = {isa = PBXBuildFile; fileRef = C591BB3575BDD25AC5C88121186B9CCC /* CTAssetsGridViewFooter.m */; };
+		8AB30391342AF6B37279C9344775A52C /* zh-Hant.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 02DDBF32D4CB42A92A6EC085D3B1D936 /* zh-Hant.lproj */; };
+		8B81B2AFA1913CCED1ECE0270345C5E6 /* UINavigationBar+YPConfigure.m in Sources */ = {isa = PBXBuildFile; fileRef = EED7BCF49D097A6730E5BD9841D45778 /* UINavigationBar+YPConfigure.m */; };
+		8DE50C3A03BC17940C9983BAD45323A7 /* CTAssetsGridViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 4B84BFAE95BD9E58A6908B879676F4F9 /* CTAssetsGridViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8ECF2C4B668B71E1C1909A3E2348DD09 /* CTAssetsGridSelectedView.h in Headers */ = {isa = PBXBuildFile; fileRef = 8A27BACB8A0DB2258C8A76CDFEE071DA /* CTAssetsGridSelectedView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8EEF718345D2EA3E7DF95A065759F4B2 /* CTAssetThumbnailOverlay.h in Headers */ = {isa = PBXBuildFile; fileRef = 586EE1A01C4B2EAB32793DCF51058E38 /* CTAssetThumbnailOverlay.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8F0C920D1CB1BE4B34D74E964DE6291D /* ko.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 8AEED6DC3CA919C0B03190CB70A88A3D /* ko.lproj */; };
+		8F91B3177BC55D7BE547A089D331105C /* it.lproj in Resources */ = {isa = PBXBuildFile; fileRef = AEC457F9FE77380765214280287B9EA3 /* it.lproj */; };
+		912FB987ED571934D237ECEF15A19A2C /* CTAssetsGridViewCell.h in Headers */ = {isa = PBXBuildFile; fileRef = 979C84D6CCD0C5DCFD11BECC43EE194B /* CTAssetsGridViewCell.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		933A1E5C9CFE767556D0799D1CF3F1D4 /* CTAssetThumbnailView.h in Headers */ = {isa = PBXBuildFile; fileRef = 203BF597FCCE931026A1FD0176F32CD6 /* CTAssetThumbnailView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		95E6294B715BF8A764D4F833F23D5DF9 /* CTAssetScrollView.h in Headers */ = {isa = PBXBuildFile; fileRef = 5144BBCEF5BCAA6142DA4620E5C0F254 /* CTAssetScrollView.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		982729F5B66125DC824A4639E5B4B2D4 /* CTAssetsNavigationController.h in Headers */ = {isa = PBXBuildFile; fileRef = 8E763936E459266BAA7143D38C37B485 /* CTAssetsNavigationController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9AA807E1BCA6E805E1E17682088F2896 /* hi-IN.lproj in Resources */ = {isa = PBXBuildFile; fileRef = C57B6A788492C842876DEAC2D0DC19BD /* hi-IN.lproj */; };
+		A04090E4556EEAA5BA1DA07E843619AB /* CTAssetsPickerController-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0AEE29FE4A9F8634256DDB6B333022E3 /* CTAssetsPickerController-dummy.m */; };
+		A4B62CB8CB83BEE57D55E18C3CDA6A61 /* fr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 7FD57283489E67B7237C78B068FD38FE /* fr.lproj */; };
+		A889680D7A0246521EF329DD7B2DDB6D /* YPNavigationController.h in Headers */ = {isa = PBXBuildFile; fileRef = 9C739A00C3E2DEAD69451ADB945DE23D /* YPNavigationController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A912BFC5F24ED0309F44B9BD4BFABA66 /* CTAssetsPageViewController+Internal.h in Headers */ = {isa = PBXBuildFile; fileRef = A579EF056A09874A9CBDA9B9D5E24950 /* CTAssetsPageViewController+Internal.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A9693B0D3A9350CB99B7C03942664215 /* NSBundle+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3E1CDCFB8083ABA70C1C20FB01380E02 /* NSBundle+CTAssetsPickerController.m */; };
+		AA28CB5C633DA2C47B0A876296B9B2BD /* CTAssetCollectionViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = B42F3E48A016A02D730A3F7115F11F62 /* CTAssetCollectionViewCell.m */; };
+		B152768F1854CFCCEE5100073CE93B3B /* NSNumberFormatter+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = 3CDAAC56D5DE0A7BB38E58FE885748BE /* NSNumberFormatter+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B1C5987602179606EA71DAD5D1DE87E4 /* YPNavigationControllerDelegateProxy.h in Headers */ = {isa = PBXBuildFile; fileRef = 06C36F5BE15E1E43E8D00B2859F4B784 /* YPNavigationControllerDelegateProxy.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B530E8223D3F427B028F67A76D69A486 /* es-MX.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 0C7B2A90203F204FAE8A486A7A9F5886 /* es-MX.lproj */; };
+		B73C712BA949B0E3C32649C733B8B62A /* CTAssetsGridViewFooter.h in Headers */ = {isa = PBXBuildFile; fileRef = 15A70AC32FE43CE275FAE066572B0004 /* CTAssetsGridViewFooter.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B776C740D067A3378A1D638722020E92 /* sv.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 40D7E17821671D70DF9D4FBB7EEFC3E6 /* sv.lproj */; };
+		B7C4DD9227CC7B293BE38F8EC0D72325 /* NSLayoutConstraint+PureLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 4B74C8842B54364D8D16CDDECF675DB0 /* NSLayoutConstraint+PureLayout.m */; };
+		BA479777B18103D7C6750FDE005FF2AF /* CTAssetSelectionButton.h in Headers */ = {isa = PBXBuildFile; fileRef = D6DEBFF406AE4F1AD220EF8CA741E8D9 /* CTAssetSelectionButton.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		BA781C526BF1889D9E47BC0CD2DCA780 /* YPNavigationBarTransitionCenter.h in Headers */ = {isa = PBXBuildFile; fileRef = C11DA86BA57BE6E9E3B97F177F2795AF /* YPNavigationBarTransitionCenter.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C0141011E013AFB96EBD80896B2DB94F /* CTAssetThumbnailStacks.m in Sources */ = {isa = PBXBuildFile; fileRef = 85EE4AB31FE185C175F1846C53262490 /* CTAssetThumbnailStacks.m */; };
+		C0634AF6F5841DF1F9F7F6AF12EF3967 /* UIImage+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 877EE30F55610CCDB91B366472D720C0 /* UIImage+CTAssetsPickerController.m */; };
+		C0AF9B364AA53EE8FCBC023238BE70C4 /* CTAssetsPickerAccessDeniedView.m in Sources */ = {isa = PBXBuildFile; fileRef = 15E1165233042E29F97C3534AFF505DD /* CTAssetsPickerAccessDeniedView.m */; };
+		C0B62BD3F100F8B897A0959994C0AD6F /* PureLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = 837769F93641596EEF856F65CA5AF1FF /* PureLayout.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C1091A40094F6E0DE23A3305F65D4FD5 /* YPNavigationBarTransitionCenter.m in Sources */ = {isa = PBXBuildFile; fileRef = D6E8CAFF6C97ED60DE2277368E7A9B9A /* YPNavigationBarTransitionCenter.m */; };
+		C1FFCF43CC9E87C5BFCCDF934A5A4019 /* YPBarConfiguration.m in Sources */ = {isa = PBXBuildFile; fileRef = 14DD77F1E6A97684D7CD0170FD5FA6D4 /* YPBarConfiguration.m */; };
+		C6AB8B8CAF9F50071E637739AF7EC9C7 /* ALView+PureLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = B741211410EF877432E0B58A31F3639B /* ALView+PureLayout.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		CC4F3075FF9CA9C644346BCD4EA95DC8 /* nl-NL.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 0D6FD9411E2ABAB7F07AB5D673DCD294 /* nl-NL.lproj */; };
+		CD1D8CE21A9741F0BB5BCD05BF68F29F /* en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = F820B359F3199F2C4B89CA90ACE7933F /* en.lproj */; };
+		D074206A8CE9F680FA513BD6926CCD56 /* zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 28F99DEFF93630DB3AE8EE8AE5A30A6C /* zh-Hans.lproj */; };
+		D8C270D8CAF4002CCE7234994ED43B37 /* NSDateFormatter+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 37C49B054FAA994F6BE6D9B07D2442E3 /* NSDateFormatter+CTAssetsPickerController.m */; };
+		D99D66A20742915D7C0B64CC204CCC23 /* YPBarConfiguration.h in Headers */ = {isa = PBXBuildFile; fileRef = D5F02319D5C5F32EAD3E54F81A33FA47 /* YPBarConfiguration.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DA8C7ED8B0F8A7A775D98255480E321E /* CTAssetsPageViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = BD18BE54EB49FB2D9E051D309C329D10 /* CTAssetsPageViewController.m */; };
+		DB59505488A8DE7CD9B1DF21015BC0A5 /* PHAsset+CTAssetsPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = BB59F8BA1870F1714CB0B3FC10968DCC /* PHAsset+CTAssetsPickerController.m */; };
+		DC5384ED20E56D401251929A921BCB70 /* he.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 8C345F1A6FAD7A8D0A772DF6F918A9B2 /* he.lproj */; };
+		DD1D513733100B53C460D164282DE546 /* UINavigationBar+YPConfigure.h in Headers */ = {isa = PBXBuildFile; fileRef = 972EA9C9DE213E4160EC8B9EFFA0BCED /* UINavigationBar+YPConfigure.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DED90DDDE3665A6A92C09DB10A1A5808 /* UIViewController+YPNavigationBarTransition.h in Headers */ = {isa = PBXBuildFile; fileRef = 58E713560E429BDF4A8C3E259877B158 /* UIViewController+YPNavigationBarTransition.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E124D55DA4E7491E0BE64A438DE04B2B /* PureLayoutDefines.h in Headers */ = {isa = PBXBuildFile; fileRef = 73DAECD8203DAAE2495B3FA221D0D48E /* PureLayoutDefines.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		E5E82555AC21172094005CC713C7FE7F /* CTAssetsViewControllerTransition.m in Sources */ = {isa = PBXBuildFile; fileRef = 881EEB941E37D0B5DA789AC1FB48B53C /* CTAssetsViewControllerTransition.m */; };
+		E65184CF3963D6D5C83592443E17E690 /* CTAssetsGridViewLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 5116AD740E6665869B58959C061C54BC /* CTAssetsGridViewLayout.m */; };
+		EC0BFEC3551CFDA0E4B6DF14464EEF32 /* YPNavigationBarProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 0B6ABBB400015BE660F4138333D3B9E7 /* YPNavigationBarProtocol.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		ED1BAA5F4272852C48EA2B14E1C7A3BE /* CTAssetsPickerNoAssetsView.m in Sources */ = {isa = PBXBuildFile; fileRef = 2C019F08DBCDDE2416E92DEDC45234EB /* CTAssetsPickerNoAssetsView.m */; };
+		EF87B98F75B9C2655147A46CB4058093 /* pt-PT.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 57B435BD2DE7EB4D50C125737D7B1CDC /* pt-PT.lproj */; };
+		F44DFBF164DF8D1276015671C42F15AE /* CTAssetThumbnailView.m in Sources */ = {isa = PBXBuildFile; fileRef = 0AD2F20C60395AD8EB320B8C1B361492 /* CTAssetThumbnailView.m */; };
+		F6E72BD7363E3FE1D6962CC3ED5B8485 /* CTAssetItemViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = F975BCF345E89446D1F34575612337DA /* CTAssetItemViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F91C820528A90289CB503722FE3DA075 /* es.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 2B1148C89676FC5DF5A7337AD4D753D6 /* es.lproj */; };
+		F98541F29C63C6FEFD16BE6D95AE4943 /* NSDateFormatter+CTAssetsPickerController.h in Headers */ = {isa = PBXBuildFile; fileRef = 99A57E83A8760857F4FBC3D1FD96F77B /* NSDateFormatter+CTAssetsPickerController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		FB247C790D40258EE11D78EF9927142A /* Pods-mcs_user-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0685D72E02EA66571B693DEDF878176B /* Pods-mcs_user-dummy.m */; };
+		FD7876D1F3FB5D2651A0F05798F14D5F /* CTAssetsPageViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = DD8777F53747D8985F2B408E184CD8D8 /* CTAssetsPageViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		15DCFDB60DFD3DE645697BCC5B036BE2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3BE3C057E9ECF98E97B97089C3B5ABA7;
+			remoteInfo = YPNavigationBarTransition;
+		};
+		1C99319892A211AA6453186F84944E82 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 06F5CDD6235E25837519792853B145A1;
+			remoteInfo = PureLayout;
+		};
+		5A9FE08B6E375D9AC4D15E4FE3DFC107 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B11866BACEE51A96C54C95E9E19B17DC;
+			remoteInfo = "CTAssetsPickerController-CTAssetsPickerController";
+		};
+		92245A5BEB43455B633BE5C73EE74EA7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 06F5CDD6235E25837519792853B145A1;
+			remoteInfo = PureLayout;
+		};
+		E50406F621A1C7F04782AD96D2E0702F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CD6E640853A7668A05274B5AA4E3913F;
+			remoteInfo = CTAssetsPickerController;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02DDBF32D4CB42A92A6EC085D3B1D936 /* zh-Hant.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "zh-Hant.lproj"; path = "CTAssetsPickerController/Resources/zh-Hant.lproj"; sourceTree = "<group>"; };
+		047A40EC1CD1E8920B42C7C4CBCD8033 /* CTAssetsPickerNoAssetsView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsPickerNoAssetsView.h; path = CTAssetsPickerController/CTAssetsPickerNoAssetsView.h; sourceTree = "<group>"; };
+		04B9424A0C90DACD62CB471D35B48921 /* id.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = id.lproj; path = CTAssetsPickerController/Resources/id.lproj; sourceTree = "<group>"; };
+		0685D72E02EA66571B693DEDF878176B /* Pods-mcs_user-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-mcs_user-dummy.m"; sourceTree = "<group>"; };
+		06C36F5BE15E1E43E8D00B2859F4B784 /* YPNavigationControllerDelegateProxy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YPNavigationControllerDelegateProxy.h; path = YPNavigationBarTransition/internal/YPNavigationControllerDelegateProxy.h; sourceTree = "<group>"; };
+		06DE0BFC1AE231E2D0A6CCCEB8E82EEB /* CTAssetsGridView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsGridView.m; path = CTAssetsPickerController/CTAssetsGridView.m; sourceTree = "<group>"; };
+		07479AF9099BCE6593463420FDDE8CA5 /* Pods-mcs_user.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-mcs_user.debug.xcconfig"; sourceTree = "<group>"; };
+		0830D42A784912D84B776E81D644B3ED /* PureLayout.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PureLayout.debug.xcconfig; sourceTree = "<group>"; };
+		097CDAA82A9547A2B8C225172B56AED4 /* CTAssetCollectionViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetCollectionViewController.h; path = CTAssetsPickerController/CTAssetCollectionViewController.h; sourceTree = "<group>"; };
+		09A244149F95C9E708C3DA77C2D77415 /* NSNumberFormatter+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSNumberFormatter+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/NSNumberFormatter+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		0AD2F20C60395AD8EB320B8C1B361492 /* CTAssetThumbnailView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetThumbnailView.m; path = CTAssetsPickerController/CTAssetThumbnailView.m; sourceTree = "<group>"; };
+		0AEE29FE4A9F8634256DDB6B333022E3 /* CTAssetsPickerController-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CTAssetsPickerController-dummy.m"; sourceTree = "<group>"; };
+		0B6ABBB400015BE660F4138333D3B9E7 /* YPNavigationBarProtocol.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YPNavigationBarProtocol.h; path = YPNavigationBarTransition/YPNavigationBarProtocol.h; sourceTree = "<group>"; };
+		0BD4A965F4D286B39A19633E4EF126F5 /* hu.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = hu.lproj; path = CTAssetsPickerController/Resources/hu.lproj; sourceTree = "<group>"; };
+		0C7B2A90203F204FAE8A486A7A9F5886 /* es-MX.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "es-MX.lproj"; path = "CTAssetsPickerController/Resources/es-MX.lproj"; sourceTree = "<group>"; };
+		0C8BD5D8C9A50B198A98509437F2D494 /* PureLayout+Internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "PureLayout+Internal.h"; path = "PureLayout/PureLayout/PureLayout+Internal.h"; sourceTree = "<group>"; };
+		0D6FD9411E2ABAB7F07AB5D673DCD294 /* nl-NL.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "nl-NL.lproj"; path = "CTAssetsPickerController/Resources/nl-NL.lproj"; sourceTree = "<group>"; };
+		11C22D60C929F555BB9C2B2AB7752423 /* CTAssetsPickerDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsPickerDefines.h; path = CTAssetsPickerController/CTAssetsPickerDefines.h; sourceTree = "<group>"; };
+		14DD77F1E6A97684D7CD0170FD5FA6D4 /* YPBarConfiguration.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YPBarConfiguration.m; path = YPNavigationBarTransition/internal/YPBarConfiguration.m; sourceTree = "<group>"; };
+		154D8B29421BFE585201F04A72FD7182 /* Pods-mcs_user-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-mcs_user-acknowledgements.markdown"; sourceTree = "<group>"; };
+		15A70AC32FE43CE275FAE066572B0004 /* CTAssetsGridViewFooter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsGridViewFooter.h; path = CTAssetsPickerController/CTAssetsGridViewFooter.h; sourceTree = "<group>"; };
+		15E1165233042E29F97C3534AFF505DD /* CTAssetsPickerAccessDeniedView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsPickerAccessDeniedView.m; path = CTAssetsPickerController/CTAssetsPickerAccessDeniedView.m; sourceTree = "<group>"; };
+		189FF3745DAB5B137CA36C50AAA6C463 /* CTAssetsGridSelectedView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsGridSelectedView.m; path = CTAssetsPickerController/CTAssetsGridSelectedView.m; sourceTree = "<group>"; };
+		194DB43C89DE3C79BBEAFA1D36BDA99C /* UIImage+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/UIImage+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		1F302D672671077D1A829FF793EA0F7B /* pt.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = pt.lproj; path = CTAssetsPickerController/Resources/pt.lproj; sourceTree = "<group>"; };
+		1F48FEE4485F1079E50AA7E9F3BCE548 /* YPNavigationBarTransition */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = YPNavigationBarTransition; path = libYPNavigationBarTransition.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		203BF597FCCE931026A1FD0176F32CD6 /* CTAssetThumbnailView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetThumbnailView.h; path = CTAssetsPickerController/CTAssetThumbnailView.h; sourceTree = "<group>"; };
+		22E24761D3D82FFC1972C4D48F78D143 /* CTAssetsPickerController+Internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CTAssetsPickerController+Internal.h"; path = "CTAssetsPickerController/Categories/CTAssetsPickerController+Internal.h"; sourceTree = "<group>"; };
+		2894AD057734DABF1B9150E6234932F7 /* NSIndexSet+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSIndexSet+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/NSIndexSet+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		28F99DEFF93630DB3AE8EE8AE5A30A6C /* zh-Hans.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "zh-Hans.lproj"; path = "CTAssetsPickerController/Resources/zh-Hans.lproj"; sourceTree = "<group>"; };
+		29EB813A9F2EC5722E31051EC28F364A /* UIImage+YPConfigure.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+YPConfigure.h"; path = "YPNavigationBarTransition/UIImage+YPConfigure.h"; sourceTree = "<group>"; };
+		2AFD8D98E658FE2777F4B556FB43F306 /* CTAssetCheckmark.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetCheckmark.m; path = CTAssetsPickerController/CTAssetCheckmark.m; sourceTree = "<group>"; };
+		2B1148C89676FC5DF5A7337AD4D753D6 /* es.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = es.lproj; path = CTAssetsPickerController/Resources/es.lproj; sourceTree = "<group>"; };
+		2C019F08DBCDDE2416E92DEDC45234EB /* CTAssetsPickerNoAssetsView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsPickerNoAssetsView.m; path = CTAssetsPickerController/CTAssetsPickerNoAssetsView.m; sourceTree = "<group>"; };
+		2F3AFCAA0535E61EE195367CAFF9A941 /* da.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = da.lproj; path = CTAssetsPickerController/Resources/da.lproj; sourceTree = "<group>"; };
+		3213BD550072EC42FBA13A4CD7EDF6D1 /* CTAssetSelectionButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetSelectionButton.m; path = CTAssetsPickerController/CTAssetSelectionButton.m; sourceTree = "<group>"; };
+		34CC02CE005D358A2A236C4744F463DC /* CTAssetItemViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetItemViewController.m; path = CTAssetsPickerController/CTAssetItemViewController.m; sourceTree = "<group>"; };
+		37C49B054FAA994F6BE6D9B07D2442E3 /* NSDateFormatter+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDateFormatter+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/NSDateFormatter+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		37C86CB8B237324407D943894CAF4292 /* fi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = fi.lproj; path = CTAssetsPickerController/Resources/fi.lproj; sourceTree = "<group>"; };
+		3B5C814F715B94D8A145D71751EFEB6D /* YPNavigationBarTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YPNavigationBarTransition.h; path = YPNavigationBarTransition/YPNavigationBarTransition.h; sourceTree = "<group>"; };
+		3CDAAC56D5DE0A7BB38E58FE885748BE /* NSNumberFormatter+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSNumberFormatter+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/NSNumberFormatter+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		3E1CDCFB8083ABA70C1C20FB01380E02 /* NSBundle+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSBundle+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/NSBundle+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		40D7E17821671D70DF9D4FBB7EEFC3E6 /* sv.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = sv.lproj; path = CTAssetsPickerController/Resources/sv.lproj; sourceTree = "<group>"; };
+		41562C60231BDD0E52524551B53B4557 /* CTAssetsPickerController.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CTAssetsPickerController.release.xcconfig; sourceTree = "<group>"; };
+		4B74C8842B54364D8D16CDDECF675DB0 /* NSLayoutConstraint+PureLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSLayoutConstraint+PureLayout.m"; path = "PureLayout/PureLayout/NSLayoutConstraint+PureLayout.m"; sourceTree = "<group>"; };
+		4B84BFAE95BD9E58A6908B879676F4F9 /* CTAssetsGridViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsGridViewController.h; path = CTAssetsPickerController/CTAssetsGridViewController.h; sourceTree = "<group>"; };
+		4C20A7B64E8EB8C3B44054BB927CE9B5 /* CTAssetsPickerController.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CTAssetsPickerController.debug.xcconfig; sourceTree = "<group>"; };
+		4FB37C35A86930B2ED93396ECD057563 /* UIImage+YPConfigure.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+YPConfigure.m"; path = "YPNavigationBarTransition/UIImage+YPConfigure.m"; sourceTree = "<group>"; };
+		5116AD740E6665869B58959C061C54BC /* CTAssetsGridViewLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsGridViewLayout.m; path = CTAssetsPickerController/CTAssetsGridViewLayout.m; sourceTree = "<group>"; };
+		5144BBCEF5BCAA6142DA4620E5C0F254 /* CTAssetScrollView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetScrollView.h; path = CTAssetsPickerController/CTAssetScrollView.h; sourceTree = "<group>"; };
+		56E7DACCBEC4275C1DB9143CBE27E40D /* PHAssetCollection+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "PHAssetCollection+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/PHAssetCollection+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		57B29416459338FA8979D715B7234F12 /* NSArray+PureLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSArray+PureLayout.h"; path = "PureLayout/PureLayout/NSArray+PureLayout.h"; sourceTree = "<group>"; };
+		57B435BD2DE7EB4D50C125737D7B1CDC /* pt-PT.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "pt-PT.lproj"; path = "CTAssetsPickerController/Resources/pt-PT.lproj"; sourceTree = "<group>"; };
+		586EE1A01C4B2EAB32793DCF51058E38 /* CTAssetThumbnailOverlay.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetThumbnailOverlay.h; path = CTAssetsPickerController/CTAssetThumbnailOverlay.h; sourceTree = "<group>"; };
+		58E713560E429BDF4A8C3E259877B158 /* UIViewController+YPNavigationBarTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+YPNavigationBarTransition.h"; path = "YPNavigationBarTransition/UIViewController+YPNavigationBarTransition.h"; sourceTree = "<group>"; };
+		5F7B3FB2CB4BD61DADFBB3F204F01E3F /* CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsPickerController.m; path = CTAssetsPickerController/CTAssetsPickerController.m; sourceTree = "<group>"; };
+		668B5A5E8B7912E571C26168633F4CCA /* ALView+PureLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "ALView+PureLayout.m"; path = "PureLayout/PureLayout/ALView+PureLayout.m"; sourceTree = "<group>"; };
+		669A6CC92C36975462E01C31EA79531B /* PureLayout-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PureLayout-prefix.pch"; sourceTree = "<group>"; };
+		6923DE116707BD0DA4F6F45258C28B0E /* UIViewController+YPNavigationBarTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+YPNavigationBarTransition.m"; path = "YPNavigationBarTransition/UIViewController+YPNavigationBarTransition.m"; sourceTree = "<group>"; };
+		6C08E1C95A996865CE9C60714E893EC1 /* CTAssetsPickerController */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = CTAssetsPickerController; path = libCTAssetsPickerController.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DB74EC031EFC2F2DC0C31D880C1E60E /* ja.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ja.lproj; path = CTAssetsPickerController/Resources/ja.lproj; sourceTree = "<group>"; };
+		73DAECD8203DAAE2495B3FA221D0D48E /* PureLayoutDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PureLayoutDefines.h; path = PureLayout/PureLayout/PureLayoutDefines.h; sourceTree = "<group>"; };
+		74DB93C1F4EB53A2B89811FD4FC66652 /* UIToolbar+YPConfigure.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIToolbar+YPConfigure.m"; path = "YPNavigationBarTransition/internal/UIToolbar+YPConfigure.m"; sourceTree = "<group>"; };
+		7D206F53FE24B5FAD51ACB7D0EB88AF8 /* de.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = de.lproj; path = CTAssetsPickerController/Resources/de.lproj; sourceTree = "<group>"; };
+		7D342A3B50F974AA5F20E07B04009503 /* CTAssetCollectionViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetCollectionViewCell.h; path = CTAssetsPickerController/CTAssetCollectionViewCell.h; sourceTree = "<group>"; };
+		7FD57283489E67B7237C78B068FD38FE /* fr.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = fr.lproj; path = CTAssetsPickerController/Resources/fr.lproj; sourceTree = "<group>"; };
+		832B148A2D841B346F0EC35D895E82AC /* CTAssetThumbnailOverlay.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetThumbnailOverlay.m; path = CTAssetsPickerController/CTAssetThumbnailOverlay.m; sourceTree = "<group>"; };
+		837769F93641596EEF856F65CA5AF1FF /* PureLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PureLayout.h; path = PureLayout/PureLayout/PureLayout.h; sourceTree = "<group>"; };
+		85EE4AB31FE185C175F1846C53262490 /* CTAssetThumbnailStacks.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetThumbnailStacks.m; path = CTAssetsPickerController/CTAssetThumbnailStacks.m; sourceTree = "<group>"; };
+		877EE30F55610CCDB91B366472D720C0 /* UIImage+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/UIImage+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		881EEB941E37D0B5DA789AC1FB48B53C /* CTAssetsViewControllerTransition.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsViewControllerTransition.m; path = CTAssetsPickerController/CTAssetsViewControllerTransition.m; sourceTree = "<group>"; };
+		8A27BACB8A0DB2258C8A76CDFEE071DA /* CTAssetsGridSelectedView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsGridSelectedView.h; path = CTAssetsPickerController/CTAssetsGridSelectedView.h; sourceTree = "<group>"; };
+		8A984C081A1E36CD90B492CA3691C0A4 /* UIToolbar+YPConfigure.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIToolbar+YPConfigure.h"; path = "YPNavigationBarTransition/internal/UIToolbar+YPConfigure.h"; sourceTree = "<group>"; };
+		8AEED6DC3CA919C0B03190CB70A88A3D /* ko.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ko.lproj; path = CTAssetsPickerController/Resources/ko.lproj; sourceTree = "<group>"; };
+		8C345F1A6FAD7A8D0A772DF6F918A9B2 /* he.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = he.lproj; path = CTAssetsPickerController/Resources/he.lproj; sourceTree = "<group>"; };
+		8C89D091B9DA45BE0248C1ED7E3344B9 /* CTAssetCheckmark.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetCheckmark.h; path = CTAssetsPickerController/CTAssetCheckmark.h; sourceTree = "<group>"; };
+		8E301ED579C5E7EC55C7EF2AD14E2235 /* CTAssetScrollView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetScrollView.m; path = CTAssetsPickerController/CTAssetScrollView.m; sourceTree = "<group>"; };
+		8E763936E459266BAA7143D38C37B485 /* CTAssetsNavigationController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsNavigationController.h; path = CTAssetsPickerController/CTAssetsNavigationController.h; sourceTree = "<group>"; };
+		90797ED0789FE0B9E6CF0D0B35730C80 /* YPNavigationBarTransition.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YPNavigationBarTransition.release.xcconfig; sourceTree = "<group>"; };
+		91F95CB2A4CC48B9FBC369916354D9E1 /* PureLayout-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "PureLayout-dummy.m"; sourceTree = "<group>"; };
+		9255D7ACDEFC949A68DE50D92871EF5D /* CTAssetPlayButton.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetPlayButton.m; path = CTAssetsPickerController/CTAssetPlayButton.m; sourceTree = "<group>"; };
+		94DCD5624F4750A2AE3776EBE66492BA /* NSBundle+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSBundle+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/NSBundle+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		95283CF0EC2858C91A02644C1A8F4DC4 /* YPNavigationController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YPNavigationController.m; path = YPNavigationBarTransition/YPNavigationController.m; sourceTree = "<group>"; };
+		972EA9C9DE213E4160EC8B9EFFA0BCED /* UINavigationBar+YPConfigure.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UINavigationBar+YPConfigure.h"; path = "YPNavigationBarTransition/internal/UINavigationBar+YPConfigure.h"; sourceTree = "<group>"; };
+		979C84D6CCD0C5DCFD11BECC43EE194B /* CTAssetsGridViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsGridViewCell.h; path = CTAssetsPickerController/CTAssetsGridViewCell.h; sourceTree = "<group>"; };
+		99A57E83A8760857F4FBC3D1FD96F77B /* NSDateFormatter+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSDateFormatter+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/NSDateFormatter+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		9AE633912A0886775F6F9A5AB1746E12 /* CTAssetPlayButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetPlayButton.h; path = CTAssetsPickerController/CTAssetPlayButton.h; sourceTree = "<group>"; };
+		9C615B7FC917D2CA9650C8755EDE03F7 /* YPNavigationBarTransitionCenterInternal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YPNavigationBarTransitionCenterInternal.h; path = YPNavigationBarTransition/internal/YPNavigationBarTransitionCenterInternal.h; sourceTree = "<group>"; };
+		9C70108994576CA0836E0C7FD1FD13B3 /* PureLayout.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PureLayout.release.xcconfig; sourceTree = "<group>"; };
+		9C739A00C3E2DEAD69451ADB945DE23D /* YPNavigationController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YPNavigationController.h; path = YPNavigationBarTransition/YPNavigationController.h; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9DDDEE89ADB68F0B53283E3361FE8C58 /* CTAssetThumbnailStacks.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetThumbnailStacks.h; path = CTAssetsPickerController/CTAssetThumbnailStacks.h; sourceTree = "<group>"; };
+		9E7F8071D620966412532D941F7A471E /* Pods-mcs_user-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-mcs_user-acknowledgements.plist"; sourceTree = "<group>"; };
+		9E930E813B7A5D0C15064DC633C8CD9C /* CTAssetsPageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsPageView.h; path = CTAssetsPickerController/CTAssetsPageView.h; sourceTree = "<group>"; };
+		A1FC0A731E50724A76B58EBB1642646B /* CTAssetsGridViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsGridViewController.m; path = CTAssetsPickerController/CTAssetsGridViewController.m; sourceTree = "<group>"; };
+		A4DA89323392E26716E69E23DC885AEE /* PHAsset+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "PHAsset+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/PHAsset+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		A579EF056A09874A9CBDA9B9D5E24950 /* CTAssetsPageViewController+Internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "CTAssetsPageViewController+Internal.h"; path = "CTAssetsPickerController/Categories/CTAssetsPageViewController+Internal.h"; sourceTree = "<group>"; };
+		A761E8AE7C7E4C14EC808D459D110222 /* CTAssetsViewControllerTransition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsViewControllerTransition.h; path = CTAssetsPickerController/CTAssetsViewControllerTransition.h; sourceTree = "<group>"; };
+		A7CE322D8F37B98264F7979998FDFCE7 /* CTAssetsPickerController-CTAssetsPickerController */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "CTAssetsPickerController-CTAssetsPickerController"; path = CTAssetsPickerController.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9079ECF79A2E9D9203A7C1C4B6CDEB4 /* ResourceBundle-CTAssetsPickerController-CTAssetsPickerController-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-CTAssetsPickerController-CTAssetsPickerController-Info.plist"; sourceTree = "<group>"; };
+		AC6055765435F202A6E9602591A3044C /* CTAssetsPageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsPageView.m; path = CTAssetsPickerController/CTAssetsPageView.m; sourceTree = "<group>"; };
+		AEC457F9FE77380765214280287B9EA3 /* it.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = it.lproj; path = CTAssetsPickerController/Resources/it.lproj; sourceTree = "<group>"; };
+		B42F3E48A016A02D730A3F7115F11F62 /* CTAssetCollectionViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetCollectionViewCell.m; path = CTAssetsPickerController/CTAssetCollectionViewCell.m; sourceTree = "<group>"; };
+		B63B071D4460BD2B9C6B3FD02FBA7D91 /* CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsPickerController.h; path = CTAssetsPickerController/CTAssetsPickerController.h; sourceTree = "<group>"; };
+		B6641E8F6E7B7D2CBCE023D67B860352 /* CTAssetsPickerController-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CTAssetsPickerController-prefix.pch"; sourceTree = "<group>"; };
+		B741211410EF877432E0B58A31F3639B /* ALView+PureLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "ALView+PureLayout.h"; path = "PureLayout/PureLayout/ALView+PureLayout.h"; sourceTree = "<group>"; };
+		BACDF00AAFEB7BBD641E50D7975AE624 /* CTAssetSelectionLabel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetSelectionLabel.h; path = CTAssetsPickerController/CTAssetSelectionLabel.h; sourceTree = "<group>"; };
+		BB59F8BA1870F1714CB0B3FC10968DCC /* PHAsset+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "PHAsset+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/PHAsset+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		BD18BE54EB49FB2D9E051D309C329D10 /* CTAssetsPageViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsPageViewController.m; path = CTAssetsPickerController/CTAssetsPageViewController.m; sourceTree = "<group>"; };
+		C11DA86BA57BE6E9E3B97F177F2795AF /* YPNavigationBarTransitionCenter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YPNavigationBarTransitionCenter.h; path = YPNavigationBarTransition/YPNavigationBarTransitionCenter.h; sourceTree = "<group>"; };
+		C355871F0D6239EE516396C13D4D7A3B /* CTAssetCollectionViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetCollectionViewController.m; path = CTAssetsPickerController/CTAssetCollectionViewController.m; sourceTree = "<group>"; };
+		C5516866BE30A86F0AFDBC868208959C /* CTAssetsGridView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsGridView.h; path = CTAssetsPickerController/CTAssetsGridView.h; sourceTree = "<group>"; };
+		C57B6A788492C842876DEAC2D0DC19BD /* hi-IN.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = "hi-IN.lproj"; path = "CTAssetsPickerController/Resources/hi-IN.lproj"; sourceTree = "<group>"; };
+		C591BB3575BDD25AC5C88121186B9CCC /* CTAssetsGridViewFooter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsGridViewFooter.m; path = CTAssetsPickerController/CTAssetsGridViewFooter.m; sourceTree = "<group>"; };
+		C7CD179A3E3FCE45479E1F76EDCC1DA6 /* NSLayoutConstraint+PureLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSLayoutConstraint+PureLayout.h"; path = "PureLayout/PureLayout/NSLayoutConstraint+PureLayout.h"; sourceTree = "<group>"; };
+		CCC6B4633760D214EB7F2850C738C50D /* UICollectionView+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UICollectionView+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/UICollectionView+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		CE673A66B30D57B2F62D4DA88545E73F /* YPNavigationBarTransition.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YPNavigationBarTransition.debug.xcconfig; sourceTree = "<group>"; };
+		D16C95B78D3CAC3FDB8340B7CA298B67 /* Pods-mcs_user-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-mcs_user-resources.sh"; sourceTree = "<group>"; };
+		D4F16D6C7DBF7B0C8C5AC73BCA4B2EF1 /* ar.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ar.lproj; path = CTAssetsPickerController/Resources/ar.lproj; sourceTree = "<group>"; };
+		D5520C88659E4D49694F361091E9A99A /* Pods-mcs_user */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-mcs_user"; path = "libPods-mcs_user.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D552D1F4C7A5BE3FF91B212AD9AA562E /* NSArray+PureLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSArray+PureLayout.m"; path = "PureLayout/PureLayout/NSArray+PureLayout.m"; sourceTree = "<group>"; };
+		D5F02319D5C5F32EAD3E54F81A33FA47 /* YPBarConfiguration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YPBarConfiguration.h; path = YPNavigationBarTransition/internal/YPBarConfiguration.h; sourceTree = "<group>"; };
+		D6DEBFF406AE4F1AD220EF8CA741E8D9 /* CTAssetSelectionButton.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetSelectionButton.h; path = CTAssetsPickerController/CTAssetSelectionButton.h; sourceTree = "<group>"; };
+		D6E8CAFF6C97ED60DE2277368E7A9B9A /* YPNavigationBarTransitionCenter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YPNavigationBarTransitionCenter.m; path = YPNavigationBarTransition/YPNavigationBarTransitionCenter.m; sourceTree = "<group>"; };
+		DCCFF1034221F909AA14073D57B5B209 /* CTAssetSelectionLabel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetSelectionLabel.m; path = CTAssetsPickerController/CTAssetSelectionLabel.m; sourceTree = "<group>"; };
+		DD8777F53747D8985F2B408E184CD8D8 /* CTAssetsPageViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsPageViewController.h; path = CTAssetsPickerController/CTAssetsPageViewController.h; sourceTree = "<group>"; };
+		DEB7D9968D773F51EC6C2D063F5DB2EE /* UICollectionView+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UICollectionView+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/UICollectionView+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		E1856C19D4EEF0E4C84FDB3A63B1ED9B /* nl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = nl.lproj; path = CTAssetsPickerController/Resources/nl.lproj; sourceTree = "<group>"; };
+		E266EF401965FF96E196430804620A24 /* PHAssetCollection+CTAssetsPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "PHAssetCollection+CTAssetsPickerController.h"; path = "CTAssetsPickerController/Categories/PHAssetCollection+CTAssetsPickerController.h"; sourceTree = "<group>"; };
+		E274D8BA858CEB58F596BEA9700B7429 /* CTAssetsNavigationController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsNavigationController.m; path = CTAssetsPickerController/CTAssetsNavigationController.m; sourceTree = "<group>"; };
+		E4E7B3DD46ABB0DBBB56BD5AE90E4911 /* PureLayout */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = PureLayout; path = libPureLayout.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5ECA343E030919A12A4BE61EB0FA61A /* YPNavigationBarTransition-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YPNavigationBarTransition-prefix.pch"; sourceTree = "<group>"; };
+		E8721B8E1913DF789A2A4480B1033907 /* NSIndexSet+CTAssetsPickerController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSIndexSet+CTAssetsPickerController.m"; path = "CTAssetsPickerController/Categories/NSIndexSet+CTAssetsPickerController.m"; sourceTree = "<group>"; };
+		E8FECEDBF815073C4940DDB817DAB2CA /* YPNavigationControllerDelegateProxy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YPNavigationControllerDelegateProxy.m; path = YPNavigationBarTransition/internal/YPNavigationControllerDelegateProxy.m; sourceTree = "<group>"; };
+		EDECFCAA88385C29CF25500693375CF0 /* ru.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ru.lproj; path = CTAssetsPickerController/Resources/ru.lproj; sourceTree = "<group>"; };
+		EED7BCF49D097A6730E5BD9841D45778 /* UINavigationBar+YPConfigure.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UINavigationBar+YPConfigure.m"; path = "YPNavigationBarTransition/internal/UINavigationBar+YPConfigure.m"; sourceTree = "<group>"; };
+		EFCA730C55F037A2D75335EEFCE05690 /* CTAssetsGridViewLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsGridViewLayout.h; path = CTAssetsPickerController/CTAssetsGridViewLayout.h; sourceTree = "<group>"; };
+		F2C10C8BD4A853F91706E9EE3DBFDBA4 /* CTAssetsGridViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = CTAssetsGridViewCell.m; path = CTAssetsPickerController/CTAssetsGridViewCell.m; sourceTree = "<group>"; };
+		F42083B1A7205FC8E72744FD181B831C /* YPNavigationBarTransition-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "YPNavigationBarTransition-dummy.m"; sourceTree = "<group>"; };
+		F820B359F3199F2C4B89CA90ACE7933F /* en.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = en.lproj; path = CTAssetsPickerController/Resources/en.lproj; sourceTree = "<group>"; };
+		F857CB7B71A65F66ECB43F57CA4141E5 /* Pods-mcs_user.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-mcs_user.release.xcconfig"; sourceTree = "<group>"; };
+		F975BCF345E89446D1F34575612337DA /* CTAssetItemViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetItemViewController.h; path = CTAssetsPickerController/CTAssetItemViewController.h; sourceTree = "<group>"; };
+		FD3CE5F64A4AFD74726F861C5CD2592A /* CTAssetsPickerAccessDeniedView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = CTAssetsPickerAccessDeniedView.h; path = CTAssetsPickerController/CTAssetsPickerAccessDeniedView.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0ECBF78608A3169929BD7CFBCFA01CD7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		759C1D556AF51F9D3BC996C8C86F1A2C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		924316168DCC2A544C6051B6346A00E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97ACC7147A33D78FCC6D011C9B48F13B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE855F77D63F86C9A284FD263DCCAE78 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0729E814166DF2C7D090A46C77A21FFF /* CTAssetsPickerController */ = {
+			isa = PBXGroup;
+			children = (
+				8C89D091B9DA45BE0248C1ED7E3344B9 /* CTAssetCheckmark.h */,
+				2AFD8D98E658FE2777F4B556FB43F306 /* CTAssetCheckmark.m */,
+				7D342A3B50F974AA5F20E07B04009503 /* CTAssetCollectionViewCell.h */,
+				B42F3E48A016A02D730A3F7115F11F62 /* CTAssetCollectionViewCell.m */,
+				097CDAA82A9547A2B8C225172B56AED4 /* CTAssetCollectionViewController.h */,
+				C355871F0D6239EE516396C13D4D7A3B /* CTAssetCollectionViewController.m */,
+				F975BCF345E89446D1F34575612337DA /* CTAssetItemViewController.h */,
+				34CC02CE005D358A2A236C4744F463DC /* CTAssetItemViewController.m */,
+				9AE633912A0886775F6F9A5AB1746E12 /* CTAssetPlayButton.h */,
+				9255D7ACDEFC949A68DE50D92871EF5D /* CTAssetPlayButton.m */,
+				5144BBCEF5BCAA6142DA4620E5C0F254 /* CTAssetScrollView.h */,
+				8E301ED579C5E7EC55C7EF2AD14E2235 /* CTAssetScrollView.m */,
+				D6DEBFF406AE4F1AD220EF8CA741E8D9 /* CTAssetSelectionButton.h */,
+				3213BD550072EC42FBA13A4CD7EDF6D1 /* CTAssetSelectionButton.m */,
+				BACDF00AAFEB7BBD641E50D7975AE624 /* CTAssetSelectionLabel.h */,
+				DCCFF1034221F909AA14073D57B5B209 /* CTAssetSelectionLabel.m */,
+				8A27BACB8A0DB2258C8A76CDFEE071DA /* CTAssetsGridSelectedView.h */,
+				189FF3745DAB5B137CA36C50AAA6C463 /* CTAssetsGridSelectedView.m */,
+				C5516866BE30A86F0AFDBC868208959C /* CTAssetsGridView.h */,
+				06DE0BFC1AE231E2D0A6CCCEB8E82EEB /* CTAssetsGridView.m */,
+				979C84D6CCD0C5DCFD11BECC43EE194B /* CTAssetsGridViewCell.h */,
+				F2C10C8BD4A853F91706E9EE3DBFDBA4 /* CTAssetsGridViewCell.m */,
+				4B84BFAE95BD9E58A6908B879676F4F9 /* CTAssetsGridViewController.h */,
+				A1FC0A731E50724A76B58EBB1642646B /* CTAssetsGridViewController.m */,
+				15A70AC32FE43CE275FAE066572B0004 /* CTAssetsGridViewFooter.h */,
+				C591BB3575BDD25AC5C88121186B9CCC /* CTAssetsGridViewFooter.m */,
+				EFCA730C55F037A2D75335EEFCE05690 /* CTAssetsGridViewLayout.h */,
+				5116AD740E6665869B58959C061C54BC /* CTAssetsGridViewLayout.m */,
+				8E763936E459266BAA7143D38C37B485 /* CTAssetsNavigationController.h */,
+				E274D8BA858CEB58F596BEA9700B7429 /* CTAssetsNavigationController.m */,
+				9E930E813B7A5D0C15064DC633C8CD9C /* CTAssetsPageView.h */,
+				AC6055765435F202A6E9602591A3044C /* CTAssetsPageView.m */,
+				DD8777F53747D8985F2B408E184CD8D8 /* CTAssetsPageViewController.h */,
+				BD18BE54EB49FB2D9E051D309C329D10 /* CTAssetsPageViewController.m */,
+				A579EF056A09874A9CBDA9B9D5E24950 /* CTAssetsPageViewController+Internal.h */,
+				FD3CE5F64A4AFD74726F861C5CD2592A /* CTAssetsPickerAccessDeniedView.h */,
+				15E1165233042E29F97C3534AFF505DD /* CTAssetsPickerAccessDeniedView.m */,
+				B63B071D4460BD2B9C6B3FD02FBA7D91 /* CTAssetsPickerController.h */,
+				5F7B3FB2CB4BD61DADFBB3F204F01E3F /* CTAssetsPickerController.m */,
+				22E24761D3D82FFC1972C4D48F78D143 /* CTAssetsPickerController+Internal.h */,
+				11C22D60C929F555BB9C2B2AB7752423 /* CTAssetsPickerDefines.h */,
+				047A40EC1CD1E8920B42C7C4CBCD8033 /* CTAssetsPickerNoAssetsView.h */,
+				2C019F08DBCDDE2416E92DEDC45234EB /* CTAssetsPickerNoAssetsView.m */,
+				A761E8AE7C7E4C14EC808D459D110222 /* CTAssetsViewControllerTransition.h */,
+				881EEB941E37D0B5DA789AC1FB48B53C /* CTAssetsViewControllerTransition.m */,
+				586EE1A01C4B2EAB32793DCF51058E38 /* CTAssetThumbnailOverlay.h */,
+				832B148A2D841B346F0EC35D895E82AC /* CTAssetThumbnailOverlay.m */,
+				9DDDEE89ADB68F0B53283E3361FE8C58 /* CTAssetThumbnailStacks.h */,
+				85EE4AB31FE185C175F1846C53262490 /* CTAssetThumbnailStacks.m */,
+				203BF597FCCE931026A1FD0176F32CD6 /* CTAssetThumbnailView.h */,
+				0AD2F20C60395AD8EB320B8C1B361492 /* CTAssetThumbnailView.m */,
+				94DCD5624F4750A2AE3776EBE66492BA /* NSBundle+CTAssetsPickerController.h */,
+				3E1CDCFB8083ABA70C1C20FB01380E02 /* NSBundle+CTAssetsPickerController.m */,
+				99A57E83A8760857F4FBC3D1FD96F77B /* NSDateFormatter+CTAssetsPickerController.h */,
+				37C49B054FAA994F6BE6D9B07D2442E3 /* NSDateFormatter+CTAssetsPickerController.m */,
+				2894AD057734DABF1B9150E6234932F7 /* NSIndexSet+CTAssetsPickerController.h */,
+				E8721B8E1913DF789A2A4480B1033907 /* NSIndexSet+CTAssetsPickerController.m */,
+				3CDAAC56D5DE0A7BB38E58FE885748BE /* NSNumberFormatter+CTAssetsPickerController.h */,
+				09A244149F95C9E708C3DA77C2D77415 /* NSNumberFormatter+CTAssetsPickerController.m */,
+				A4DA89323392E26716E69E23DC885AEE /* PHAsset+CTAssetsPickerController.h */,
+				BB59F8BA1870F1714CB0B3FC10968DCC /* PHAsset+CTAssetsPickerController.m */,
+				E266EF401965FF96E196430804620A24 /* PHAssetCollection+CTAssetsPickerController.h */,
+				56E7DACCBEC4275C1DB9143CBE27E40D /* PHAssetCollection+CTAssetsPickerController.m */,
+				DEB7D9968D773F51EC6C2D063F5DB2EE /* UICollectionView+CTAssetsPickerController.h */,
+				CCC6B4633760D214EB7F2850C738C50D /* UICollectionView+CTAssetsPickerController.m */,
+				194DB43C89DE3C79BBEAFA1D36BDA99C /* UIImage+CTAssetsPickerController.h */,
+				877EE30F55610CCDB91B366472D720C0 /* UIImage+CTAssetsPickerController.m */,
+				4CC4C08EB00FB5AB67791DCA0F9FEFDE /* Resources */,
+				50905DE72CB99A7A82CC7393903C548A /* Support Files */,
+			);
+			name = CTAssetsPickerController;
+			path = CTAssetsPickerController;
+			sourceTree = "<group>";
+		};
+		075D4F5B2873D626DEE8B494AAF11AB6 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				91F95CB2A4CC48B9FBC369916354D9E1 /* PureLayout-dummy.m */,
+				669A6CC92C36975462E01C31EA79531B /* PureLayout-prefix.pch */,
+				0830D42A784912D84B776E81D644B3ED /* PureLayout.debug.xcconfig */,
+				9C70108994576CA0836E0C7FD1FD13B3 /* PureLayout.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/PureLayout";
+			sourceTree = "<group>";
+		};
+		3457077DFF47FFCB82EE64AFD2F5B9D7 /* Pods-mcs_user */ = {
+			isa = PBXGroup;
+			children = (
+				154D8B29421BFE585201F04A72FD7182 /* Pods-mcs_user-acknowledgements.markdown */,
+				9E7F8071D620966412532D941F7A471E /* Pods-mcs_user-acknowledgements.plist */,
+				0685D72E02EA66571B693DEDF878176B /* Pods-mcs_user-dummy.m */,
+				D16C95B78D3CAC3FDB8340B7CA298B67 /* Pods-mcs_user-resources.sh */,
+				07479AF9099BCE6593463420FDDE8CA5 /* Pods-mcs_user.debug.xcconfig */,
+				F857CB7B71A65F66ECB43F57CA4141E5 /* Pods-mcs_user.release.xcconfig */,
+			);
+			name = "Pods-mcs_user";
+			path = "Target Support Files/Pods-mcs_user";
+			sourceTree = "<group>";
+		};
+		4CC4C08EB00FB5AB67791DCA0F9FEFDE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D4F16D6C7DBF7B0C8C5AC73BCA4B2EF1 /* ar.lproj */,
+				2F3AFCAA0535E61EE195367CAFF9A941 /* da.lproj */,
+				7D206F53FE24B5FAD51ACB7D0EB88AF8 /* de.lproj */,
+				F820B359F3199F2C4B89CA90ACE7933F /* en.lproj */,
+				2B1148C89676FC5DF5A7337AD4D753D6 /* es.lproj */,
+				0C7B2A90203F204FAE8A486A7A9F5886 /* es-MX.lproj */,
+				37C86CB8B237324407D943894CAF4292 /* fi.lproj */,
+				7FD57283489E67B7237C78B068FD38FE /* fr.lproj */,
+				8C345F1A6FAD7A8D0A772DF6F918A9B2 /* he.lproj */,
+				C57B6A788492C842876DEAC2D0DC19BD /* hi-IN.lproj */,
+				0BD4A965F4D286B39A19633E4EF126F5 /* hu.lproj */,
+				04B9424A0C90DACD62CB471D35B48921 /* id.lproj */,
+				AEC457F9FE77380765214280287B9EA3 /* it.lproj */,
+				6DB74EC031EFC2F2DC0C31D880C1E60E /* ja.lproj */,
+				8AEED6DC3CA919C0B03190CB70A88A3D /* ko.lproj */,
+				E1856C19D4EEF0E4C84FDB3A63B1ED9B /* nl.lproj */,
+				0D6FD9411E2ABAB7F07AB5D673DCD294 /* nl-NL.lproj */,
+				1F302D672671077D1A829FF793EA0F7B /* pt.lproj */,
+				57B435BD2DE7EB4D50C125737D7B1CDC /* pt-PT.lproj */,
+				EDECFCAA88385C29CF25500693375CF0 /* ru.lproj */,
+				40D7E17821671D70DF9D4FBB7EEFC3E6 /* sv.lproj */,
+				28F99DEFF93630DB3AE8EE8AE5A30A6C /* zh-Hans.lproj */,
+				02DDBF32D4CB42A92A6EC085D3B1D936 /* zh-Hant.lproj */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		50905DE72CB99A7A82CC7393903C548A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0AEE29FE4A9F8634256DDB6B333022E3 /* CTAssetsPickerController-dummy.m */,
+				B6641E8F6E7B7D2CBCE023D67B860352 /* CTAssetsPickerController-prefix.pch */,
+				4C20A7B64E8EB8C3B44054BB927CE9B5 /* CTAssetsPickerController.debug.xcconfig */,
+				41562C60231BDD0E52524551B53B4557 /* CTAssetsPickerController.release.xcconfig */,
+				A9079ECF79A2E9D9203A7C1C4B6CDEB4 /* ResourceBundle-CTAssetsPickerController-CTAssetsPickerController-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/CTAssetsPickerController";
+			sourceTree = "<group>";
+		};
+		601EAB2A687AC13251443F52FB68F075 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				3457077DFF47FFCB82EE64AFD2F5B9D7 /* Pods-mcs_user */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		6146604CE1D424CE51F2A2247600CA13 /* YPNavigationBarTransition */ = {
+			isa = PBXGroup;
+			children = (
+				29EB813A9F2EC5722E31051EC28F364A /* UIImage+YPConfigure.h */,
+				4FB37C35A86930B2ED93396ECD057563 /* UIImage+YPConfigure.m */,
+				972EA9C9DE213E4160EC8B9EFFA0BCED /* UINavigationBar+YPConfigure.h */,
+				EED7BCF49D097A6730E5BD9841D45778 /* UINavigationBar+YPConfigure.m */,
+				8A984C081A1E36CD90B492CA3691C0A4 /* UIToolbar+YPConfigure.h */,
+				74DB93C1F4EB53A2B89811FD4FC66652 /* UIToolbar+YPConfigure.m */,
+				58E713560E429BDF4A8C3E259877B158 /* UIViewController+YPNavigationBarTransition.h */,
+				6923DE116707BD0DA4F6F45258C28B0E /* UIViewController+YPNavigationBarTransition.m */,
+				D5F02319D5C5F32EAD3E54F81A33FA47 /* YPBarConfiguration.h */,
+				14DD77F1E6A97684D7CD0170FD5FA6D4 /* YPBarConfiguration.m */,
+				0B6ABBB400015BE660F4138333D3B9E7 /* YPNavigationBarProtocol.h */,
+				3B5C814F715B94D8A145D71751EFEB6D /* YPNavigationBarTransition.h */,
+				C11DA86BA57BE6E9E3B97F177F2795AF /* YPNavigationBarTransitionCenter.h */,
+				D6E8CAFF6C97ED60DE2277368E7A9B9A /* YPNavigationBarTransitionCenter.m */,
+				9C615B7FC917D2CA9650C8755EDE03F7 /* YPNavigationBarTransitionCenterInternal.h */,
+				9C739A00C3E2DEAD69451ADB945DE23D /* YPNavigationController.h */,
+				95283CF0EC2858C91A02644C1A8F4DC4 /* YPNavigationController.m */,
+				06C36F5BE15E1E43E8D00B2859F4B784 /* YPNavigationControllerDelegateProxy.h */,
+				E8FECEDBF815073C4940DDB817DAB2CA /* YPNavigationControllerDelegateProxy.m */,
+				CC5F9C56EA38754720EA68796CDE8B2E /* Support Files */,
+			);
+			name = YPNavigationBarTransition;
+			path = YPNavigationBarTransition;
+			sourceTree = "<group>";
+		};
+		8D1F72EE596D2A26FA04ED21FBA5EF05 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0729E814166DF2C7D090A46C77A21FFF /* CTAssetsPickerController */,
+				CE47338ABEB1890857CE247B79EE43A7 /* PureLayout */,
+				6146604CE1D424CE51F2A2247600CA13 /* YPNavigationBarTransition */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		CC5F9C56EA38754720EA68796CDE8B2E /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				F42083B1A7205FC8E72744FD181B831C /* YPNavigationBarTransition-dummy.m */,
+				E5ECA343E030919A12A4BE61EB0FA61A /* YPNavigationBarTransition-prefix.pch */,
+				CE673A66B30D57B2F62D4DA88545E73F /* YPNavigationBarTransition.debug.xcconfig */,
+				90797ED0789FE0B9E6CF0D0B35730C80 /* YPNavigationBarTransition.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/YPNavigationBarTransition";
+			sourceTree = "<group>";
+		};
+		CE47338ABEB1890857CE247B79EE43A7 /* PureLayout */ = {
+			isa = PBXGroup;
+			children = (
+				B741211410EF877432E0B58A31F3639B /* ALView+PureLayout.h */,
+				668B5A5E8B7912E571C26168633F4CCA /* ALView+PureLayout.m */,
+				57B29416459338FA8979D715B7234F12 /* NSArray+PureLayout.h */,
+				D552D1F4C7A5BE3FF91B212AD9AA562E /* NSArray+PureLayout.m */,
+				C7CD179A3E3FCE45479E1F76EDCC1DA6 /* NSLayoutConstraint+PureLayout.h */,
+				4B74C8842B54364D8D16CDDECF675DB0 /* NSLayoutConstraint+PureLayout.m */,
+				837769F93641596EEF856F65CA5AF1FF /* PureLayout.h */,
+				0C8BD5D8C9A50B198A98509437F2D494 /* PureLayout+Internal.h */,
+				73DAECD8203DAAE2495B3FA221D0D48E /* PureLayoutDefines.h */,
+				075D4F5B2873D626DEE8B494AAF11AB6 /* Support Files */,
+			);
+			name = PureLayout;
+			path = PureLayout;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				8D1F72EE596D2A26FA04ED21FBA5EF05 /* Pods */,
+				D5B27A376912DDD065BC46C68734F56A /* Products */,
+				601EAB2A687AC13251443F52FB68F075 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D5B27A376912DDD065BC46C68734F56A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6C08E1C95A996865CE9C60714E893EC1 /* CTAssetsPickerController */,
+				A7CE322D8F37B98264F7979998FDFCE7 /* CTAssetsPickerController-CTAssetsPickerController */,
+				D5520C88659E4D49694F361091E9A99A /* Pods-mcs_user */,
+				E4E7B3DD46ABB0DBBB56BD5AE90E4911 /* PureLayout */,
+				1F48FEE4485F1079E50AA7E9F3BCE548 /* YPNavigationBarTransition */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		38B5A6FFB1522CA655DC544D4E6440B4 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3636646F31ABD9B5473360FB774784CE /* UIImage+YPConfigure.h in Headers */,
+				DD1D513733100B53C460D164282DE546 /* UINavigationBar+YPConfigure.h in Headers */,
+				3061A6070ADDDC5C9EFEE955556AD5E3 /* UIToolbar+YPConfigure.h in Headers */,
+				DED90DDDE3665A6A92C09DB10A1A5808 /* UIViewController+YPNavigationBarTransition.h in Headers */,
+				D99D66A20742915D7C0B64CC204CCC23 /* YPBarConfiguration.h in Headers */,
+				EC0BFEC3551CFDA0E4B6DF14464EEF32 /* YPNavigationBarProtocol.h in Headers */,
+				2E676F232FC0E1B510C2B0A30EEF3C3A /* YPNavigationBarTransition.h in Headers */,
+				BA781C526BF1889D9E47BC0CD2DCA780 /* YPNavigationBarTransitionCenter.h in Headers */,
+				4D99BDA257138434BF27A6D4124B2438 /* YPNavigationBarTransitionCenterInternal.h in Headers */,
+				A889680D7A0246521EF329DD7B2DDB6D /* YPNavigationController.h in Headers */,
+				B1C5987602179606EA71DAD5D1DE87E4 /* YPNavigationControllerDelegateProxy.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4E63AD33D2169F8439B461C8C32BB7BC /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5715FE48D58F9E948675F0B2D02352FB /* CTAssetCheckmark.h in Headers */,
+				64C94D330D67C61D6822A8F989B8E963 /* CTAssetCollectionViewCell.h in Headers */,
+				8634C0932AE4314C80AE2F9A70AD129A /* CTAssetCollectionViewController.h in Headers */,
+				F6E72BD7363E3FE1D6962CC3ED5B8485 /* CTAssetItemViewController.h in Headers */,
+				3DD4425B2DC33E5367346FE0399DFE41 /* CTAssetPlayButton.h in Headers */,
+				95E6294B715BF8A764D4F833F23D5DF9 /* CTAssetScrollView.h in Headers */,
+				BA479777B18103D7C6750FDE005FF2AF /* CTAssetSelectionButton.h in Headers */,
+				362ABBB50A7648F7E8D885F3C71D3FD1 /* CTAssetSelectionLabel.h in Headers */,
+				8ECF2C4B668B71E1C1909A3E2348DD09 /* CTAssetsGridSelectedView.h in Headers */,
+				085AF0FCC35E3DAC0A31E4AC18A4B01F /* CTAssetsGridView.h in Headers */,
+				912FB987ED571934D237ECEF15A19A2C /* CTAssetsGridViewCell.h in Headers */,
+				8DE50C3A03BC17940C9983BAD45323A7 /* CTAssetsGridViewController.h in Headers */,
+				B73C712BA949B0E3C32649C733B8B62A /* CTAssetsGridViewFooter.h in Headers */,
+				44EF3D1442BF279B457DF9AB1E124D9B /* CTAssetsGridViewLayout.h in Headers */,
+				982729F5B66125DC824A4639E5B4B2D4 /* CTAssetsNavigationController.h in Headers */,
+				0B2D8D0FBBB8AC0124263FD3C26945FE /* CTAssetsPageView.h in Headers */,
+				FD7876D1F3FB5D2651A0F05798F14D5F /* CTAssetsPageViewController.h in Headers */,
+				A912BFC5F24ED0309F44B9BD4BFABA66 /* CTAssetsPageViewController+Internal.h in Headers */,
+				599E5C69BB6F49A3A1E8BAFD7688C571 /* CTAssetsPickerAccessDeniedView.h in Headers */,
+				709859BABF8CB290904AFAFD3D67B761 /* CTAssetsPickerController.h in Headers */,
+				8340E84EEB292016DD3016ECDFCA3A84 /* CTAssetsPickerController+Internal.h in Headers */,
+				6D94DD5CAD98715D8425F43952DD85CC /* CTAssetsPickerDefines.h in Headers */,
+				73DCD6054596619792E97CFDAB13A8B0 /* CTAssetsPickerNoAssetsView.h in Headers */,
+				13B78F117C6FA0C283123C98EE6FEE45 /* CTAssetsViewControllerTransition.h in Headers */,
+				8EEF718345D2EA3E7DF95A065759F4B2 /* CTAssetThumbnailOverlay.h in Headers */,
+				2330AED7F1A6392D555A3B60B504FA31 /* CTAssetThumbnailStacks.h in Headers */,
+				933A1E5C9CFE767556D0799D1CF3F1D4 /* CTAssetThumbnailView.h in Headers */,
+				7088418917B1C1B1435A6FCC5094C663 /* NSBundle+CTAssetsPickerController.h in Headers */,
+				F98541F29C63C6FEFD16BE6D95AE4943 /* NSDateFormatter+CTAssetsPickerController.h in Headers */,
+				7E6AB098787EB2F16C0E9C631E092124 /* NSIndexSet+CTAssetsPickerController.h in Headers */,
+				B152768F1854CFCCEE5100073CE93B3B /* NSNumberFormatter+CTAssetsPickerController.h in Headers */,
+				4D6C15DC0344FE5DDB0A2ED470FB3A76 /* PHAsset+CTAssetsPickerController.h in Headers */,
+				1165454B1DAD09632DB3CF8A244C4AED /* PHAssetCollection+CTAssetsPickerController.h in Headers */,
+				46529472C28D4DF30C8A2A43860EF39D /* UICollectionView+CTAssetsPickerController.h in Headers */,
+				43DD2C4EBFD4B3B1DF66CE7446338B77 /* UIImage+CTAssetsPickerController.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81F8AF9790DF2869DEDC096B2B068EED /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6A3AF9EF375F69320353F8CB446813B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C6AB8B8CAF9F50071E637739AF7EC9C7 /* ALView+PureLayout.h in Headers */,
+				282265BAB6449EE50DD97D6DABCAF351 /* NSArray+PureLayout.h in Headers */,
+				71B86F92A619D9FB8CEF94B4ED62A93E /* NSLayoutConstraint+PureLayout.h in Headers */,
+				C0B62BD3F100F8B897A0959994C0AD6F /* PureLayout.h in Headers */,
+				4D54A3077D8046BAFB9B1D8F89818FEB /* PureLayout+Internal.h in Headers */,
+				E124D55DA4E7491E0BE64A438DE04B2B /* PureLayoutDefines.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		06F5CDD6235E25837519792853B145A1 /* PureLayout */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC1309AEBE7C3E1E7DB8F746C6CC95D7 /* Build configuration list for PBXNativeTarget "PureLayout" */;
+			buildPhases = (
+				C6A3AF9EF375F69320353F8CB446813B /* Headers */,
+				5BAFD751D197868AC4C2876FB8047B38 /* Sources */,
+				924316168DCC2A544C6051B6346A00E6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PureLayout;
+			productName = PureLayout;
+			productReference = E4E7B3DD46ABB0DBBB56BD5AE90E4911 /* PureLayout */;
+			productType = "com.apple.product-type.library.static";
+		};
+		3BE3C057E9ECF98E97B97089C3B5ABA7 /* YPNavigationBarTransition */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9ADF28A9BA44E200170D73B8BB52821D /* Build configuration list for PBXNativeTarget "YPNavigationBarTransition" */;
+			buildPhases = (
+				38B5A6FFB1522CA655DC544D4E6440B4 /* Headers */,
+				FB494EAA993D815F3DE2B16F243B1E07 /* Sources */,
+				97ACC7147A33D78FCC6D011C9B48F13B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YPNavigationBarTransition;
+			productName = YPNavigationBarTransition;
+			productReference = 1F48FEE4485F1079E50AA7E9F3BCE548 /* YPNavigationBarTransition */;
+			productType = "com.apple.product-type.library.static";
+		};
+		5FD81277C47AF161E0D750376CC54EB4 /* Pods-mcs_user */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1532B498D33FA71BB6D1E3F3CD11CD3 /* Build configuration list for PBXNativeTarget "Pods-mcs_user" */;
+			buildPhases = (
+				81F8AF9790DF2869DEDC096B2B068EED /* Headers */,
+				CFCDE3E0A501A7C32594C8B94DF2F731 /* Sources */,
+				0ECBF78608A3169929BD7CFBCFA01CD7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ABA6AA4FE4D3AFBC2D8EFE8F48168A13 /* PBXTargetDependency */,
+				264B7F9D63916735903ACFF3921F8790 /* PBXTargetDependency */,
+				E7D16846B21A0764DC578F0011D35014 /* PBXTargetDependency */,
+			);
+			name = "Pods-mcs_user";
+			productName = "Pods-mcs_user";
+			productReference = D5520C88659E4D49694F361091E9A99A /* Pods-mcs_user */;
+			productType = "com.apple.product-type.library.static";
+		};
+		B11866BACEE51A96C54C95E9E19B17DC /* CTAssetsPickerController-CTAssetsPickerController */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA42CB80C26588575DE34614A0B46A4C /* Build configuration list for PBXNativeTarget "CTAssetsPickerController-CTAssetsPickerController" */;
+			buildPhases = (
+				13B140383569B92B90049961DEFC56D4 /* Sources */,
+				759C1D556AF51F9D3BC996C8C86F1A2C /* Frameworks */,
+				CF91FA2FC3C221EA04B5951F5C89DB29 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CTAssetsPickerController-CTAssetsPickerController";
+			productName = CTAssetsPickerController;
+			productReference = A7CE322D8F37B98264F7979998FDFCE7 /* CTAssetsPickerController-CTAssetsPickerController */;
+			productType = "com.apple.product-type.bundle";
+		};
+		CD6E640853A7668A05274B5AA4E3913F /* CTAssetsPickerController */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE435A2E54F08D25105863D91511B767 /* Build configuration list for PBXNativeTarget "CTAssetsPickerController" */;
+			buildPhases = (
+				4E63AD33D2169F8439B461C8C32BB7BC /* Headers */,
+				702C95CF68495091252AD2A17E9E36AF /* Sources */,
+				EE855F77D63F86C9A284FD263DCCAE78 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10498703FD26BDA383DB9D07E0128411 /* PBXTargetDependency */,
+				6E924C3DCD943843200384CE7B0E221C /* PBXTargetDependency */,
+			);
+			name = CTAssetsPickerController;
+			productName = CTAssetsPickerController;
+			productReference = 6C08E1C95A996865CE9C60714E893EC1 /* CTAssetsPickerController */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ar,
+				da,
+				de,
+				en,
+				es,
+				"es-MX",
+				fi,
+				fr,
+				he,
+				"hi-IN",
+				hu,
+				id,
+				it,
+				ja,
+				ko,
+				nl,
+				"nl-NL",
+				pt,
+				"pt-PT",
+				ru,
+				sv,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D5B27A376912DDD065BC46C68734F56A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CD6E640853A7668A05274B5AA4E3913F /* CTAssetsPickerController */,
+				B11866BACEE51A96C54C95E9E19B17DC /* CTAssetsPickerController-CTAssetsPickerController */,
+				5FD81277C47AF161E0D750376CC54EB4 /* Pods-mcs_user */,
+				06F5CDD6235E25837519792853B145A1 /* PureLayout */,
+				3BE3C057E9ECF98E97B97089C3B5ABA7 /* YPNavigationBarTransition */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF91FA2FC3C221EA04B5951F5C89DB29 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				427B4083295948C49E22E48186541C08 /* ar.lproj in Resources */,
+				6FB0B38C9AA705EEDE8126E8086DFDDA /* da.lproj in Resources */,
+				60A6A3B18398E2378A5BB2BD6619B4B8 /* de.lproj in Resources */,
+				CD1D8CE21A9741F0BB5BCD05BF68F29F /* en.lproj in Resources */,
+				F91C820528A90289CB503722FE3DA075 /* es.lproj in Resources */,
+				B530E8223D3F427B028F67A76D69A486 /* es-MX.lproj in Resources */,
+				2991EF024276C8CBD46CDB413AE9AF92 /* fi.lproj in Resources */,
+				A4B62CB8CB83BEE57D55E18C3CDA6A61 /* fr.lproj in Resources */,
+				DC5384ED20E56D401251929A921BCB70 /* he.lproj in Resources */,
+				9AA807E1BCA6E805E1E17682088F2896 /* hi-IN.lproj in Resources */,
+				0737FAB9763474E7AE95A2CBA9A31425 /* hu.lproj in Resources */,
+				856DEF98FBCE046AFF65081FD0658070 /* id.lproj in Resources */,
+				8F91B3177BC55D7BE547A089D331105C /* it.lproj in Resources */,
+				1EDDAA9CDC1A64A1A9EC347481F97A34 /* ja.lproj in Resources */,
+				8F0C920D1CB1BE4B34D74E964DE6291D /* ko.lproj in Resources */,
+				1AE798A111FB5170F11F096D2BBAEDD0 /* nl.lproj in Resources */,
+				CC4F3075FF9CA9C644346BCD4EA95DC8 /* nl-NL.lproj in Resources */,
+				0AAECDCA66836EA1399B43033B5F378C /* pt.lproj in Resources */,
+				EF87B98F75B9C2655147A46CB4058093 /* pt-PT.lproj in Resources */,
+				07FB013AFCCC185014C7D19D34F80712 /* ru.lproj in Resources */,
+				B776C740D067A3378A1D638722020E92 /* sv.lproj in Resources */,
+				D074206A8CE9F680FA513BD6926CCD56 /* zh-Hans.lproj in Resources */,
+				8AB30391342AF6B37279C9344775A52C /* zh-Hant.lproj in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B140383569B92B90049961DEFC56D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BAFD751D197868AC4C2876FB8047B38 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				332388892B00258EFE17890AC84D375A /* ALView+PureLayout.m in Sources */,
+				55C1FF1E29EE93DE1CF2E35E685E1029 /* NSArray+PureLayout.m in Sources */,
+				B7C4DD9227CC7B293BE38F8EC0D72325 /* NSLayoutConstraint+PureLayout.m in Sources */,
+				5D4B95C150B3820CD3F4E40656856F9D /* PureLayout-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		702C95CF68495091252AD2A17E9E36AF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C8071C9F9D4599563502B374F1E5D9E /* CTAssetCheckmark.m in Sources */,
+				AA28CB5C633DA2C47B0A876296B9B2BD /* CTAssetCollectionViewCell.m in Sources */,
+				411B0CE14F462C57954955EB58C96D68 /* CTAssetCollectionViewController.m in Sources */,
+				566E3931862A136D4362868374A1F39E /* CTAssetItemViewController.m in Sources */,
+				63858E642CF59765C4BA6FA725EF5437 /* CTAssetPlayButton.m in Sources */,
+				040CC7F57FDD5F489EE9226CA27CB104 /* CTAssetScrollView.m in Sources */,
+				2CE1EECFCF7ADD688CAD5E27B9D90728 /* CTAssetSelectionButton.m in Sources */,
+				33C99D09C3CB771AC11CBB6F0CADF89A /* CTAssetSelectionLabel.m in Sources */,
+				3B7C29113E336EE106D1B031E01F0572 /* CTAssetsGridSelectedView.m in Sources */,
+				39264B3DB684B56A7BCC08EE7E0EB56E /* CTAssetsGridView.m in Sources */,
+				17D0A231E04B5A5442BCB60363BB3065 /* CTAssetsGridViewCell.m in Sources */,
+				420946A2F01B0ADAA7CEA6E4F14A1971 /* CTAssetsGridViewController.m in Sources */,
+				86624ECDE01D664A4F500C853D4F56F2 /* CTAssetsGridViewFooter.m in Sources */,
+				E65184CF3963D6D5C83592443E17E690 /* CTAssetsGridViewLayout.m in Sources */,
+				316C6AE3B52492BCC3C8A62AB42B95F3 /* CTAssetsNavigationController.m in Sources */,
+				58B6203F42DD451FA4EA12AB55167C3E /* CTAssetsPageView.m in Sources */,
+				DA8C7ED8B0F8A7A775D98255480E321E /* CTAssetsPageViewController.m in Sources */,
+				C0AF9B364AA53EE8FCBC023238BE70C4 /* CTAssetsPickerAccessDeniedView.m in Sources */,
+				821E860C84BDB0EC3FA566E7505CD6D2 /* CTAssetsPickerController.m in Sources */,
+				A04090E4556EEAA5BA1DA07E843619AB /* CTAssetsPickerController-dummy.m in Sources */,
+				ED1BAA5F4272852C48EA2B14E1C7A3BE /* CTAssetsPickerNoAssetsView.m in Sources */,
+				E5E82555AC21172094005CC713C7FE7F /* CTAssetsViewControllerTransition.m in Sources */,
+				1C7AEE3C8423AAAD0B2FACE6038EAE19 /* CTAssetThumbnailOverlay.m in Sources */,
+				C0141011E013AFB96EBD80896B2DB94F /* CTAssetThumbnailStacks.m in Sources */,
+				F44DFBF164DF8D1276015671C42F15AE /* CTAssetThumbnailView.m in Sources */,
+				A9693B0D3A9350CB99B7C03942664215 /* NSBundle+CTAssetsPickerController.m in Sources */,
+				D8C270D8CAF4002CCE7234994ED43B37 /* NSDateFormatter+CTAssetsPickerController.m in Sources */,
+				16DDD0E14DEF30EA34317568B7C58484 /* NSIndexSet+CTAssetsPickerController.m in Sources */,
+				0418AF7A103D876D536FBE4060443E63 /* NSNumberFormatter+CTAssetsPickerController.m in Sources */,
+				DB59505488A8DE7CD9B1DF21015BC0A5 /* PHAsset+CTAssetsPickerController.m in Sources */,
+				0776850A15EB2BCEF35CFCFBB378AE3F /* PHAssetCollection+CTAssetsPickerController.m in Sources */,
+				21B5696941D458FAA93D41224EF329EA /* UICollectionView+CTAssetsPickerController.m in Sources */,
+				C0634AF6F5841DF1F9F7F6AF12EF3967 /* UIImage+CTAssetsPickerController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFCDE3E0A501A7C32594C8B94DF2F731 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB247C790D40258EE11D78EF9927142A /* Pods-mcs_user-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB494EAA993D815F3DE2B16F243B1E07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3121F45F3D1EBFCC987976073B3C9492 /* UIImage+YPConfigure.m in Sources */,
+				8B81B2AFA1913CCED1ECE0270345C5E6 /* UINavigationBar+YPConfigure.m in Sources */,
+				499558CBC2984920C77C908952F771EA /* UIToolbar+YPConfigure.m in Sources */,
+				0029BBDC548FDEEF855A57585F27A3E2 /* UIViewController+YPNavigationBarTransition.m in Sources */,
+				C1FFCF43CC9E87C5BFCCDF934A5A4019 /* YPBarConfiguration.m in Sources */,
+				7CE784F2F03CC8A6A7B3FFF13BDEB394 /* YPNavigationBarTransition-dummy.m in Sources */,
+				C1091A40094F6E0DE23A3305F65D4FD5 /* YPNavigationBarTransitionCenter.m in Sources */,
+				73E7F6D83F3B952FEA0F78B4CBC50484 /* YPNavigationController.m in Sources */,
+				02E825713470DE94033145E7A05953DE /* YPNavigationControllerDelegateProxy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		10498703FD26BDA383DB9D07E0128411 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "CTAssetsPickerController-CTAssetsPickerController";
+			target = B11866BACEE51A96C54C95E9E19B17DC /* CTAssetsPickerController-CTAssetsPickerController */;
+			targetProxy = 5A9FE08B6E375D9AC4D15E4FE3DFC107 /* PBXContainerItemProxy */;
+		};
+		264B7F9D63916735903ACFF3921F8790 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PureLayout;
+			target = 06F5CDD6235E25837519792853B145A1 /* PureLayout */;
+			targetProxy = 1C99319892A211AA6453186F84944E82 /* PBXContainerItemProxy */;
+		};
+		6E924C3DCD943843200384CE7B0E221C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PureLayout;
+			target = 06F5CDD6235E25837519792853B145A1 /* PureLayout */;
+			targetProxy = 92245A5BEB43455B633BE5C73EE74EA7 /* PBXContainerItemProxy */;
+		};
+		ABA6AA4FE4D3AFBC2D8EFE8F48168A13 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CTAssetsPickerController;
+			target = CD6E640853A7668A05274B5AA4E3913F /* CTAssetsPickerController */;
+			targetProxy = E50406F621A1C7F04782AD96D2E0702F /* PBXContainerItemProxy */;
+		};
+		E7D16846B21A0764DC578F0011D35014 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YPNavigationBarTransition;
+			target = 3BE3C057E9ECF98E97B97089C3B5ABA7 /* YPNavigationBarTransition */;
+			targetProxy = 15DCFDB60DFD3DE645697BCC5B036BE2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D92F5E0FA46E1B99872F449354A3D44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 90797ED0789FE0B9E6CF0D0B35730C80 /* YPNavigationBarTransition.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/YPNavigationBarTransition/YPNavigationBarTransition-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = YPNavigationBarTransition;
+				PRODUCT_NAME = YPNavigationBarTransition;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		200A26219FB7D5A2E92F6FF3C433F8C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F857CB7B71A65F66ECB43F57CA4141E5 /* Pods-mcs_user.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		2BDD3A1ABC072856671396C31107D7B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9C70108994576CA0836E0C7FD1FD13B3 /* PureLayout.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/PureLayout/PureLayout-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = PureLayout;
+				PRODUCT_NAME = PureLayout;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		329BC83A428025AC973FA5A93D76E9FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 41562C60231BDD0E52524551B53B4557 /* CTAssetsPickerController.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CTAssetsPickerController/CTAssetsPickerController-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = CTAssetsPickerController;
+				PRODUCT_NAME = CTAssetsPickerController;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		354B217DB627ECAEFEDFB0903583E727 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4C20A7B64E8EB8C3B44054BB927CE9B5 /* CTAssetsPickerController.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/CTAssetsPickerController/CTAssetsPickerController-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = CTAssetsPickerController;
+				PRODUCT_NAME = CTAssetsPickerController;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4D4F6710EF7F6424C455E1950A14AAED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CE673A66B30D57B2F62D4DA88545E73F /* YPNavigationBarTransition.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/YPNavigationBarTransition/YPNavigationBarTransition-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = YPNavigationBarTransition;
+				PRODUCT_NAME = YPNavigationBarTransition;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4F0C099AD7606B828A6643394A7981B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 41562C60231BDD0E52524551B53B4557 /* CTAssetsPickerController.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CTAssetsPickerController";
+				IBSC_MODULE = CTAssetsPickerController;
+				INFOPLIST_FILE = "Target Support Files/CTAssetsPickerController/ResourceBundle-CTAssetsPickerController-CTAssetsPickerController-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				PRODUCT_NAME = CTAssetsPickerController;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		78C692F094804CC887F8752CD8A11BF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0830D42A784912D84B776E81D644B3ED /* PureLayout.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/PureLayout/PureLayout-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = PureLayout;
+				PRODUCT_NAME = PureLayout;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8E1F627E0E26DAB4FFCC029D668754F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 07479AF9099BCE6593463420FDDE8CA5 /* Pods-mcs_user.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		EECC80663472C3DB0801A391CA998C9C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4C20A7B64E8EB8C3B44054BB927CE9B5 /* CTAssetsPickerController.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/CTAssetsPickerController";
+				IBSC_MODULE = CTAssetsPickerController;
+				INFOPLIST_FILE = "Target Support Files/CTAssetsPickerController/ResourceBundle-CTAssetsPickerController-CTAssetsPickerController-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				PRODUCT_NAME = CTAssetsPickerController;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9ADF28A9BA44E200170D73B8BB52821D /* Build configuration list for PBXNativeTarget "YPNavigationBarTransition" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D4F6710EF7F6424C455E1950A14AAED /* Debug */,
+				1D92F5E0FA46E1B99872F449354A3D44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1532B498D33FA71BB6D1E3F3CD11CD3 /* Build configuration list for PBXNativeTarget "Pods-mcs_user" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E1F627E0E26DAB4FFCC029D668754F5 /* Debug */,
+				200A26219FB7D5A2E92F6FF3C433F8C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC1309AEBE7C3E1E7DB8F746C6CC95D7 /* Build configuration list for PBXNativeTarget "PureLayout" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78C692F094804CC887F8752CD8A11BF4 /* Debug */,
+				2BDD3A1ABC072856671396C31107D7B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA42CB80C26588575DE34614A0B46A4C /* Build configuration list for PBXNativeTarget "CTAssetsPickerController-CTAssetsPickerController" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EECC80663472C3DB0801A391CA998C9C /* Debug */,
+				4F0C099AD7606B828A6643394A7981B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE435A2E54F08D25105863D91511B767 /* Build configuration list for PBXNativeTarget "CTAssetsPickerController" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				354B217DB627ECAEFEDFB0903583E727 /* Debug */,
+				329BC83A428025AC973FA5A93D76E9FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

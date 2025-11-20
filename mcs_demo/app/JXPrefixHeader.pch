@@ -1,0 +1,18 @@
+//
+//  JXPrefixHeader.pch
+//  im_mcs
+//
+//  Created by luo on 15/12/15.
+//  Copyright (c) 2015年 jiaxin. All rights reserved.
+//
+
+#ifndef im_mcs_JXPrefixHeader_pch
+#define im_mcs_JXPrefixHeader_pch
+
+#import "JXSDKHelper.h"
+
+#import "JXTool.h"
+#define kJXCachedAgent @"kJXCachedAgent"
+#define kJXCachedHost @"kJXCachedHost"
+
+#endif

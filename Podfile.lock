@@ -1,0 +1,24 @@
+PODS:
+  - CTAssetsPickerController (3.3.1):
+    - PureLayout (~> 3.0.0)
+  - PureLayout (3.0.2)
+  - YPNavigationBarTransition (2.2.3)
+
+DEPENDENCIES:
+  - CTAssetsPickerController
+  - YPNavigationBarTransition (= 2.2.3)
+
+SPEC REPOS:
+  trunk:
+    - CTAssetsPickerController
+    - PureLayout
+    - YPNavigationBarTransition
+
+SPEC CHECKSUMS:
+  CTAssetsPickerController: b1d1d50ab87cf6b8b13531de5f4530482e7e53ed
+  PureLayout: 4d550abe49a94f24c2808b9b95db9131685fe4cd
+  YPNavigationBarTransition: d3d8c0e4cced41dec43647832bb45737d79cc8b0
+
+PODFILE CHECKSUM: 4f0abb1970b0f2e8bc25cf1beeaba4e139d056ba
+
+COCOAPODS: 1.16.2
